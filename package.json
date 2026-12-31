@@ -1,0 +1,14 @@
+{
+  "name": "grexxx-dj-booking-system",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "db:create": "wrangler d1 create grexxdj-bookings",
+    "db:migrate": "wrangler d1 migrations apply grexxdj-bookings --remote",
+    "dev": "wrangler pages dev public",
+    "deploy": "wrangler pages deploy public --project-name grexxxdj"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
